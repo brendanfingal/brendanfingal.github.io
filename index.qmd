@@ -1,5 +1,5 @@
 ---
-title: "Alicia"
+title: "Brendan"
 subtitle: "Data Scientist"
 # `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
 image: profile.jpg
@@ -19,7 +19,7 @@ A little bit about me and my life.
 
 ## Education
 
-University of XYZ, City \| Location \| Sept 20XX - June 20XX
+Reed College, Portland, OR, 2024-2028
 
 ## Experience
 
