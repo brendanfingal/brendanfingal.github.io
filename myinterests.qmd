@@ -1,0 +1,10 @@
+---
+title: "My interests"
+format: html
+editor: visual
+---
+
+I have some hobbies such as cooking.
+Here is me cooking:
+
+![](brendanfingal.jpeg)

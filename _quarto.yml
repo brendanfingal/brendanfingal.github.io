@@ -11,6 +11,8 @@ website:
     right:
       - text: Home
         href: index.qmd
+      - text: My Hobbies
+        href: myinterests.qmd
     tools: 
       - icon: github
         text: Github
